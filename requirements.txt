@@ -1,0 +1,5 @@
+# Dependências do Modern Biplanes: WW1 Edition
+# Instale usando: pip install -r requirements.txt
+
+pygame>=2.5.2
+numpy>=1.26.0  # Opcional, mas útil para certas manipulações de imagem futuras
